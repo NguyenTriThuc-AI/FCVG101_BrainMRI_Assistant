@@ -1,0 +1,11 @@
+{
+  "width": 512,
+  "height": 512,
+  "channels": 3,
+  "mean_intensity": 26.28893280029297,
+  "std_intensity": 37.493147549570025,
+  "laplacian_variance": 46.36225891113281,
+  "harris_points": 250,
+  "orb_keypoints": 1000,
+  "ratio_test_matches_on_affine_view": 508
+}

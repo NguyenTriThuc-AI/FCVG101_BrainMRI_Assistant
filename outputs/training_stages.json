@@ -1,0 +1,103 @@
+{
+  "note": "Model weights were carried forward between four stages. The AdamW optimizer state was reinitialized at each stage; stage learning rates were reduced. Values are from logged console outputs.",
+  "total_epochs_run": 16,
+  "train_loss": [
+    1.2395,
+    1.0979,
+    0.9911,
+    0.8799,
+    0.7956,
+    0.7402,
+    0.6936,
+    0.6479,
+    0.6207,
+    0.5961,
+    0.5795,
+    0.5561,
+    0.5618,
+    0.5509,
+    0.5452,
+    0.5335
+  ],
+  "train_accuracy": [
+    0.449,
+    0.6,
+    0.6572,
+    0.6997,
+    0.7321,
+    0.7509,
+    0.759,
+    0.7757,
+    0.7808,
+    0.7939,
+    0.7875,
+    0.8006,
+    0.795,
+    0.8045,
+    0.798,
+    0.8079
+  ],
+  "val_loss": [
+    1.4168,
+    1.3313,
+    1.1186,
+    1.096,
+    0.8616,
+    0.7613,
+    0.6903,
+    0.6554,
+    0.6467,
+    0.6201,
+    0.5957,
+    0.5973,
+    0.5912,
+    0.5698,
+    0.5608,
+    0.557
+  ],
+  "val_accuracy": [
+    0.2431,
+    0.3037,
+    0.5477,
+    0.5431,
+    0.6431,
+    0.7138,
+    0.7541,
+    0.7394,
+    0.7578,
+    0.7706,
+    0.7771,
+    0.7477,
+    0.7697,
+    0.7789,
+    0.7734,
+    0.767
+  ],
+  "stages": [
+    {
+      "stage": 1,
+      "epochs": 4,
+      "learning_rate": 0.0005
+    },
+    {
+      "stage": 2,
+      "epochs": 4,
+      "learning_rate": 0.0003
+    },
+    {
+      "stage": 3,
+      "epochs": 4,
+      "learning_rate": 0.0002
+    },
+    {
+      "stage": 4,
+      "epochs": 4,
+      "learning_rate": 0.0001
+    }
+  ],
+  "final_test_accuracy": 0.7398753894080997,
+  "macro_precision": 0.7276810875840272,
+  "macro_recall": 0.7344543413464137,
+  "macro_f1": 0.7300576838357398,
+  "weighted_f1": 0.7359904540096011
+}

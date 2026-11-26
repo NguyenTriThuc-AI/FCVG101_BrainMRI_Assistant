@@ -1,0 +1,43 @@
+{
+  "Original": {
+    "mean": 26.28854751586914,
+    "std": 37.496470525704694,
+    "laplacian_variance": 46.65538787841797
+  },
+  "Box (5x5)": {
+    "mean": 26.28683090209961,
+    "std": 36.66772572160537,
+    "laplacian_variance": 4.285942077636719
+  },
+  "Gaussian (5x5)": {
+    "mean": 26.28744888305664,
+    "std": 36.9411886146205,
+    "laplacian_variance": 7.674507141113281
+  },
+  "Median (5x5)": {
+    "mean": 26.230815887451172,
+    "std": 36.90079721055348,
+    "laplacian_variance": 20.127609252929688
+  },
+  "Grayscale": {
+    "mean": 26.28854751586914,
+    "std": 37.496470525704694,
+    "laplacian_variance": 46.65538787841797
+  },
+  "Sobel X": {
+    "nonzero_pixels": 127710,
+    "mean": 14.892303466796875
+  },
+  "Sobel Y": {
+    "nonzero_pixels": 125367,
+    "mean": 13.812786102294922
+  },
+  "Gradient magnitude": {
+    "nonzero_pixels": 137635,
+    "mean": 11.692108154296875
+  },
+  "Canny": {
+    "nonzero_pixels": 8014,
+    "mean": 7.795600891113281
+  }
+}

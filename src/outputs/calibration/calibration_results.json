@@ -1,0 +1,63 @@
+{
+  "used_images": [
+    "calibration_0.jpg",
+    "calibration_1.jpg",
+    "calibration_10.jpg",
+    "calibration_2.jpg",
+    "calibration_3.jpg",
+    "calibration_4.jpg",
+    "calibration_5.jpg",
+    "calibration_6.jpg",
+    "calibration_7.jpg",
+    "calibration_8.jpg",
+    "calibration_9.jpg"
+  ],
+  "image_size": [
+    1071,
+    1428
+  ],
+  "pattern": [
+    6,
+    9
+  ],
+  "square_size_m": 0.02,
+  "rms_reprojection_error": 2.3976754308071406,
+  "camera_matrix": [
+    [
+      1303.4699282324646,
+      0.0,
+      533.6589859415825
+    ],
+    [
+      0.0,
+      1309.229607955134,
+      691.1844149315104
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion_coefficients": [
+    0.4369144522053567,
+    -2.419409144816179,
+    -0.003846942016927304,
+    0.0009374299733379976,
+    4.314963703121515
+  ],
+  "per_image_reprojection_error": {
+    "calibration_0.jpg": 1.3717807001411193,
+    "calibration_1.jpg": 1.3717807001411193,
+    "calibration_10.jpg": 1.2099563757213696,
+    "calibration_2.jpg": 4.276580320455926,
+    "calibration_3.jpg": 3.1864380311615075,
+    "calibration_4.jpg": 4.897008871803422,
+    "calibration_5.jpg": 1.0775675410636611,
+    "calibration_6.jpg": 1.272302899848635,
+    "calibration_7.jpg": 1.3038575153391299,
+    "calibration_8.jpg": 0.8248827922850464,
+    "calibration_9.jpg": 0.6528304629057506
+  },
+  "undistortion_comparison": "outputs/calibration\\undistortion_comparison.jpg"
+}

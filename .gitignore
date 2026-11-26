@@ -1,0 +1,38 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Raw and processed MRI datasets
+data/raw/
+data/processed/
+
+# Temporary archives
+*.zip
+*.rar
+
+# Temporary files
+*.tmp
+*.log
+
+# Brain MRI datasets
+data/
+
+# Large original checkerboard images
+Checkerboard/
